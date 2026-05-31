@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated paper."
+title: "PITCH — Parsing Integrated-gradients and Trees to Create Hypotheses"
+authors:
+  - family-names: Chen
+    given-names: "Jerry C.C."
+  - family-names: Hong
+    given-names: Yunqi
+  - family-names: Bermudez
+    given-names: Alexandra
+  - family-names: Hu
+    given-names: "Jimmy K."
+  - family-names: Hsieh
+    given-names: Cho-Jui
+  - family-names: Lin
+    given-names: "Neil Y.C."
+preferred-citation:
+  type: article
+  title: "Mapping Non-Linear Regulatory Hierarchies via Predictive Feature Attribution and Language Model Synthesis"
+  authors:
+    - family-names: Chen
+      given-names: "Jerry C.C."
+    - family-names: Hong
+      given-names: Yunqi
+    - family-names: Bermudez
+      given-names: Alexandra
+    - family-names: Hu
+      given-names: "Jimmy K."
+    - family-names: Hsieh
+      given-names: Cho-Jui
+    - family-names: Lin
+      given-names: "Neil Y.C."

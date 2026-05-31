@@ -1,0 +1,197 @@
+{
+  "dataset": "cosmx",
+  "device": "Apple MPS (GPU)",
+  "seed": 20,
+  "n_cells": 30000,
+  "n_features": 500,
+  "target": "Ki-67",
+  "mlp": {
+    "pearson_r": 0.6316912174224854,
+    "r2": 0.34670692682266235,
+    "rmse": 0.6086441278457642
+  },
+  "linear": {
+    "pearson_r": 0.599257230758667,
+    "r2": 0.35636138916015625,
+    "rmse": 0.6041300892829895
+  },
+  "ig_top_features": [
+    {
+      "feature": "PTMA",
+      "mean_abs_attr": 0.08822038024663925
+    },
+    {
+      "feature": "PABPC1",
+      "mean_abs_attr": 0.05179697275161743
+    },
+    {
+      "feature": "CKS2",
+      "mean_abs_attr": 0.048272307962179184
+    },
+    {
+      "feature": "FTH1",
+      "mean_abs_attr": 0.04438839480280876
+    },
+    {
+      "feature": "FABP7",
+      "mean_abs_attr": 0.04139437898993492
+    },
+    {
+      "feature": "HDGF",
+      "mean_abs_attr": 0.03933759033679962
+    },
+    {
+      "feature": "TUBA1C",
+      "mean_abs_attr": 0.03841359168291092
+    },
+    {
+      "feature": "RPLP0",
+      "mean_abs_attr": 0.0382903553545475
+    },
+    {
+      "feature": "SERHL2",
+      "mean_abs_attr": 0.03786897659301758
+    },
+    {
+      "feature": "TUBB4B",
+      "mean_abs_attr": 0.03509560599923134
+    },
+    {
+      "feature": "RPS18",
+      "mean_abs_attr": 0.03372672572731972
+    },
+    {
+      "feature": "MUCL1",
+      "mean_abs_attr": 0.03131556883454323
+    },
+    {
+      "feature": "RPS27",
+      "mean_abs_attr": 0.02855946123600006
+    },
+    {
+      "feature": "GLUL",
+      "mean_abs_attr": 0.026885297149419785
+    },
+    {
+      "feature": "ALDOA",
+      "mean_abs_attr": 0.026070894673466682
+    },
+    {
+      "feature": "COX8A",
+      "mean_abs_attr": 0.02587524615228176
+    },
+    {
+      "feature": "RPS3A",
+      "mean_abs_attr": 0.024937070906162262
+    },
+    {
+      "feature": "ARF3",
+      "mean_abs_attr": 0.024857409298419952
+    },
+    {
+      "feature": "H3C15",
+      "mean_abs_attr": 0.02473989874124527
+    },
+    {
+      "feature": "RPL41",
+      "mean_abs_attr": 0.0245523601770401
+    }
+  ],
+  "dt_focus_feature": "PTMA",
+  "dt_positive_leaves": 8,
+  "dt_best_leaf_precision": 0.8977777777777778,
+  "dt_heldout_precision": 0.4037433155080214,
+  "dt_positive_rules": [
+    {
+      "conditions": [
+        "H3C15 <= 0.117",
+        "RPL41 <= 0.700",
+        "TUBA1C > 0.588",
+        "CALM2 > 0.692"
+      ],
+      "precision": 0.5149700598802395,
+      "n": 410,
+      "n_positive": 0
+    },
+    {
+      "conditions": [
+        "H3C15 <= 0.117",
+        "RPL41 > 0.700",
+        "HNRNPA2B1 <= 0.983",
+        "TUBA1B > 0.722"
+      ],
+      "precision": 0.5319693094629157,
+      "n": 470,
+      "n_positive": 0
+    },
+    {
+      "conditions": [
+        "H3C15 <= 0.117",
+        "RPL41 > 0.700",
+        "HNRNPA2B1 > 0.983",
+        "TUBA1C > 0.588"
+      ],
+      "precision": 0.7452745274527453,
+      "n": 490,
+      "n_positive": 0
+    },
+    {
+      "conditions": [
+        "H3C15 > 0.117",
+        "H3C15 <= 1.096",
+        "RPL41 <= 0.274",
+        "HDGF > 0.720"
+      ],
+      "precision": 0.555858310626703,
+      "n": 214,
+      "n_positive": 0
+    },
+    {
+      "conditions": [
+        "H3C15 > 0.117",
+        "H3C15 <= 1.096",
+        "RPL41 > 0.274",
+        "HNRNPA2B1 <= 1.308"
+      ],
+      "precision": 0.6045918367346939,
+      "n": 857,
+      "n_positive": 0
+    },
+    {
+      "conditions": [
+        "H3C15 > 0.117",
+        "H3C15 <= 1.096",
+        "RPL41 > 0.274",
+        "HNRNPA2B1 > 1.308"
+      ],
+      "precision": 0.8271954674220963,
+      "n": 402,
+      "n_positive": 0
+    },
+    {
+      "conditions": [
+        "H3C15 > 0.117",
+        "H3C15 > 1.096",
+        "RPL35 <= 0.006"
+      ],
+      "precision": 0.6829268292682927,
+      "n": 420,
+      "n_positive": 0
+    },
+    {
+      "conditions": [
+        "H3C15 > 0.117",
+        "H3C15 > 1.096",
+        "RPL35 > 0.006"
+      ],
+      "precision": 0.8977777777777778,
+      "n": 1176,
+      "n_positive": 0
+    }
+  ],
+  "expected": {
+    "mlp_pearson_r": "~0.59 (vs linear ~0.44)",
+    "ig_top_feature": "PTMA",
+    "dt_rule": "RPLP0+/HNRNPA2B1+/TUBB4B+ (n~981)"
+  }
+}

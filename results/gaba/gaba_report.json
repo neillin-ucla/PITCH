@@ -1,0 +1,187 @@
+{
+  "dataset": "gaba",
+  "device": "Apple MPS (GPU)",
+  "seed": 11,
+  "n_cells": 3395,
+  "n_features": 1000,
+  "target": "input resistance",
+  "mlp": {
+    "pearson_r": 0.7591780424118042,
+    "r2": 0.5675886869430542,
+    "rmse": 0.6439016461372375
+  },
+  "linear": {
+    "pearson_r": 0.7009423971176147,
+    "r2": 0.4408636689186096,
+    "rmse": 0.7322002649307251
+  },
+  "ig_top_features": [
+    {
+      "feature": "Fxyd6",
+      "mean_abs_attr": 0.041942693293094635
+    },
+    {
+      "feature": "Kcnq5",
+      "mean_abs_attr": 0.03201691433787346
+    },
+    {
+      "feature": "Fam19a2",
+      "mean_abs_attr": 0.03157583996653557
+    },
+    {
+      "feature": "Coro6",
+      "mean_abs_attr": 0.02750202640891075
+    },
+    {
+      "feature": "Nrgn",
+      "mean_abs_attr": 0.024185391142964363
+    },
+    {
+      "feature": "Mgat4c",
+      "mean_abs_attr": 0.022360501810908318
+    },
+    {
+      "feature": "Fmn1",
+      "mean_abs_attr": 0.022086892277002335
+    },
+    {
+      "feature": "Pcdh8",
+      "mean_abs_attr": 0.021876715123653412
+    },
+    {
+      "feature": "Cnr1",
+      "mean_abs_attr": 0.021725576370954514
+    },
+    {
+      "feature": "6330403K07Rik",
+      "mean_abs_attr": 0.021517153829336166
+    },
+    {
+      "feature": "Pde1a",
+      "mean_abs_attr": 0.02136981673538685
+    },
+    {
+      "feature": "Erbb4",
+      "mean_abs_attr": 0.02097824588418007
+    },
+    {
+      "feature": "Crtac1",
+      "mean_abs_attr": 0.02083396352827549
+    },
+    {
+      "feature": "Fgf11",
+      "mean_abs_attr": 0.020303528755903244
+    },
+    {
+      "feature": "Ephx4",
+      "mean_abs_attr": 0.02009405381977558
+    },
+    {
+      "feature": "Tshz3",
+      "mean_abs_attr": 0.01982472650706768
+    },
+    {
+      "feature": "Lingo2",
+      "mean_abs_attr": 0.01948661543428898
+    },
+    {
+      "feature": "Cadps2",
+      "mean_abs_attr": 0.019272129982709885
+    },
+    {
+      "feature": "Lhx6",
+      "mean_abs_attr": 0.01898667775094509
+    },
+    {
+      "feature": "Egr3",
+      "mean_abs_attr": 0.018943695351481438
+    }
+  ],
+  "dt_focus_feature": "Fxyd6",
+  "dt_positive_leaves": 7,
+  "dt_best_leaf_precision": 0.9696969696969697,
+  "dt_heldout_precision": 0.47863247863247865,
+  "dt_positive_rules": [
+    {
+      "conditions": [
+        "Cnr1 <= 0.899",
+        "Crhbp <= 1.834",
+        "Penk <= 0.869",
+        "Sst > 1.454"
+      ],
+      "precision": 0.5633802816901409,
+      "n": 41,
+      "n_positive": 0
+    },
+    {
+      "conditions": [
+        "Cnr1 <= 0.899",
+        "Crhbp <= 1.834",
+        "Penk > 0.869",
+        "Gap43 > 0.627"
+      ],
+      "precision": 0.542713567839196,
+      "n": 118,
+      "n_positive": 0
+    },
+    {
+      "conditions": [
+        "Cnr1 <= 0.899",
+        "Crhbp > 1.834",
+        "Zeb2 <= -0.024"
+      ],
+      "precision": 0.8955223880597015,
+      "n": 66,
+      "n_positive": 0
+    },
+    {
+      "conditions": [
+        "Cnr1 > 0.899",
+        "Synpr <= 0.574",
+        "Sez6 <= 1.388",
+        "Tle4 > 0.929"
+      ],
+      "precision": 0.7272727272727273,
+      "n": 5,
+      "n_positive": 0
+    },
+    {
+      "conditions": [
+        "Cnr1 > 0.899",
+        "Synpr <= 0.574",
+        "Sez6 > 1.388",
+        "Kit <= 0.239"
+      ],
+      "precision": 0.9696969696969697,
+      "n": 9,
+      "n_positive": 0
+    },
+    {
+      "conditions": [
+        "Cnr1 > 0.899",
+        "Synpr > 0.574",
+        "Snca <= 0.788",
+        "March3 > 1.620"
+      ],
+      "precision": 0.7850467289719626,
+      "n": 44,
+      "n_positive": 0
+    },
+    {
+      "conditions": [
+        "Cnr1 > 0.899",
+        "Synpr > 0.574",
+        "Snca > 0.788",
+        "Lin7a <= 1.124"
+      ],
+      "precision": 0.8948545861297539,
+      "n": 147,
+      "n_positive": 0
+    }
+  ],
+  "expected": {
+    "mlp_pearson_r": "~0.77",
+    "ig_top_feature": "Fxyd6 (also Kcnq5, Kcnmb4, Htr3a)",
+    "dt_subclasses": "CGE-VIP (Htr3a+/Cnr1+), MGE-SST (Kcnq5-/Pde1a+/Coro6+)"
+  }
+}

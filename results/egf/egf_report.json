@@ -1,0 +1,193 @@
+{
+  "dataset": "egf",
+  "device": "Apple MPS (GPU)",
+  "seed": 42,
+  "concentration_ng_ml": 10,
+  "per_concentration_mlp_vs_linear": {
+    "0": {
+      "mlp_r": 0.7311003804206848,
+      "linear_r": 0.6490401029586792,
+      "n_test": 4887
+    },
+    "1": {
+      "mlp_r": 0.7643144130706787,
+      "linear_r": 0.6748507022857666,
+      "n_test": 5099
+    },
+    "6.25": {
+      "mlp_r": 0.885399580001831,
+      "linear_r": 0.8631879091262817,
+      "n_test": 4893
+    },
+    "10": {
+      "mlp_r": 0.923815131187439,
+      "linear_r": 0.8845096826553345,
+      "n_test": 4722
+    },
+    "25": {
+      "mlp_r": 0.9279764890670776,
+      "linear_r": 0.8575657606124878,
+      "n_test": 4793
+    },
+    "100": {
+      "mlp_r": 0.9336076974868774,
+      "linear_r": 0.9204701781272888,
+      "n_test": 4611
+    }
+  },
+  "ig_top_features": [
+    {
+      "feature": "Cytoplasm Texture Haralick contrast Actin",
+      "mean_abs_attr": 0.689339280128479
+    },
+    {
+      "feature": "Cytoplasm Intensity mean EEA1",
+      "mean_abs_attr": 0.6203740239143372
+    },
+    {
+      "feature": "Cytoplasm Texture Haralick info measure corr",
+      "mean_abs_attr": 0.5892043709754944
+    },
+    {
+      "feature": "Cytoplasm Intensity sum EEA1",
+      "mean_abs_attr": 0.5451858639717102
+    },
+    {
+      "feature": "Intensity std EEA1",
+      "mean_abs_attr": 0.3735591173171997
+    },
+    {
+      "feature": "Cytoplasm Intensity std EEA1",
+      "mean_abs_attr": 0.36263275146484375
+    },
+    {
+      "feature": "Cytoplasm Texture Haralick info measure corr",
+      "mean_abs_attr": 0.35844022035598755
+    },
+    {
+      "feature": "Cytoplasm Texture Haralick entropy EEA1",
+      "mean_abs_attr": 0.2920442521572113
+    },
+    {
+      "feature": "Cytoplasm Intensity mean VPS35",
+      "mean_abs_attr": 0.23304057121276855
+    },
+    {
+      "feature": "Intensity mean EEA1",
+      "mean_abs_attr": 0.215971902012825
+    },
+    {
+      "feature": "Cytoplasm Texture Haralick entropy Actin",
+      "mean_abs_attr": 0.21329236030578613
+    },
+    {
+      "feature": "Cytoplasm Intensity mean SUCCS",
+      "mean_abs_attr": 0.20379523932933807
+    },
+    {
+      "feature": "Intensity sum EEA1",
+      "mean_abs_attr": 0.19285765290260315
+    },
+    {
+      "feature": "Cytobody Intensity mean EEA1",
+      "mean_abs_attr": 0.17534905672073364
+    },
+    {
+      "feature": "Cytoplasm Texture Haralick correlation Actin",
+      "mean_abs_attr": 0.16740025579929352
+    },
+    {
+      "feature": "Cytobody Intensity sum EEA1",
+      "mean_abs_attr": 0.16125783324241638
+    },
+    {
+      "feature": "Cytoplasm Intensity mean Actin",
+      "mean_abs_attr": 0.14652565121650696
+    },
+    {
+      "feature": "Intensity mean Actin",
+      "mean_abs_attr": 0.13873042166233063
+    },
+    {
+      "feature": "Cytoplasm Intensity sum SUCCS",
+      "mean_abs_attr": 0.13612255454063416
+    },
+    {
+      "feature": "Nucleus Intensity mean Actin",
+      "mean_abs_attr": 0.12990747392177582
+    }
+  ],
+  "dt_focus": "Cytoplasm Intensity mean Actin",
+  "dt_best_leaf_precision_classweight4": 0.9136307818256242,
+  "dt_best_leaf_precision_classweight_none": 1.0,
+  "dt_heldout_precision_classweight4": 0.5121951219512195,
+  "dt_heldout_precision_classweight_none": 0.6823529411764706,
+  "negative_control_heldout_classweight4": 0.2900552486187845,
+  "negative_control_heldout_classweight_none": 0.43,
+  "dt_positive_rules": [
+    {
+      "conditions": [
+        "Cytoplasm Intensity mean Paxillin <= 0.778",
+        "Cytoplasm Intensity mean Paxillin <= 0.517",
+        "Nucleus Intensity mean PCNA <= -1.527",
+        "Nucleus Morphology Perimeter <= 1.054"
+      ],
+      "precision": 0.5384615384615384,
+      "n": 186
+    },
+    {
+      "conditions": [
+        "Cytoplasm Intensity mean Paxillin <= 0.778",
+        "Cytoplasm Intensity mean Paxillin > 0.517",
+        "Nucleus Intensity mean YAP > -0.462",
+        "Nucleus Intensity mean YAP > 0.953"
+      ],
+      "precision": 0.6081081081081081,
+      "n": 161
+    },
+    {
+      "conditions": [
+        "Cytoplasm Intensity mean Paxillin > 0.778",
+        "Cytoplasm Intensity mean Paxillin <= 1.115",
+        "Nucleus Intensity mean YAP <= 0.646",
+        "Nucleus Intensity mean PCNA > 0.195"
+      ],
+      "precision": 0.6031746031746031,
+      "n": 345
+    },
+    {
+      "conditions": [
+        "Cytoplasm Intensity mean Paxillin > 0.778",
+        "Cytoplasm Intensity mean Paxillin <= 1.115",
+        "Nucleus Intensity mean YAP > 0.646"
+      ],
+      "precision": 0.7644444444444445,
+      "n": 288
+    },
+    {
+      "conditions": [
+        "Cytoplasm Intensity mean Paxillin > 0.778",
+        "Cytoplasm Intensity mean Paxillin > 1.115",
+        "Cytoplasm Intensity mean Paxillin <= 1.345",
+        "Nucleus Intensity mean YAP > -1.405"
+      ],
+      "precision": 0.7838444278234854,
+      "n": 551
+    },
+    {
+      "conditions": [
+        "Cytoplasm Intensity mean Paxillin > 0.778",
+        "Cytoplasm Intensity mean Paxillin > 1.115",
+        "Cytoplasm Intensity mean Paxillin > 1.345"
+      ],
+      "precision": 0.9136307818256242,
+      "n": 769
+    }
+  ],
+  "expected": {
+    "mlp_gt_linear_at": "1 & 10 ng/mL",
+    "ig_top": "Actin, EEA1",
+    "dt_best_leaf_precision": "~0.905 (paper best target-zone node)",
+    "negative_control_precision": "~0.53 (classifier fails)"
+  }
+}

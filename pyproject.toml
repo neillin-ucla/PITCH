@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pitch-interpretability"
+version = "1.0.0"
+description = "PITCH — MLP + Integrated Gradients + Decision Tree for interpretable feature attribution on single-cell multi-omics"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy",
+    "pandas",
+    "scipy",
+    "pyarrow",
+    "torch>=2.1",
+    "captum",
+    "scikit-learn",
+    "matplotlib",
+]
+
+[project.optional-dependencies]
+benchmark = ["lightgbm"]
+preprocess = ["h5py", "openpyxl"]   # only needed to re-distil data from raw sources
+
+[tool.setuptools]
+packages = ["pitch"]

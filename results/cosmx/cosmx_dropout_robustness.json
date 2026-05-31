@@ -1,0 +1,35 @@
+{
+  "expected": "MLP holds r~0.44 at 70% feature loss",
+  "results": [
+    {
+      "dropout_fraction": 0.0,
+      "n_features": 500,
+      "mlp_pearson_r": 0.6316912174224854,
+      "linear_pearson_r": 0.599257230758667
+    },
+    {
+      "dropout_fraction": 0.3,
+      "n_features": 350,
+      "mlp_pearson_r": 0.6062098741531372,
+      "linear_pearson_r": 0.5924344062805176
+    },
+    {
+      "dropout_fraction": 0.5,
+      "n_features": 250,
+      "mlp_pearson_r": 0.5808926224708557,
+      "linear_pearson_r": 0.574926495552063
+    },
+    {
+      "dropout_fraction": 0.7,
+      "n_features": 150,
+      "mlp_pearson_r": 0.5563704967498779,
+      "linear_pearson_r": 0.568100094795227
+    },
+    {
+      "dropout_fraction": 0.9,
+      "n_features": 50,
+      "mlp_pearson_r": 0.4771762788295746,
+      "linear_pearson_r": 0.5235501527786255
+    }
+  ]
+}

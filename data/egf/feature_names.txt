@@ -1,0 +1,510 @@
+Nucleus Morphology Area
+Nucleus Morphology Perimeter
+Nucleus Morphology Eccentricity
+Nucleus Morphology Extent
+Nucleus Morphology Convexity
+Nucleus Morphology Circularity
+Nucleus Morphology Roundness
+Nucleus Morphology Elongation
+Nucleus Morphology Equivalent Diameter
+Nucleus Morphology Major Axis Length
+Nucleus Morphology Minor Axis Length
+Nucleus Morphology Maximum Radius
+Nucleus Morphology Mean Radius
+Morphology Area
+Morphology Perimeter
+Morphology Eccentricity
+Morphology Extent
+Morphology Convexity
+Morphology Circularity
+Morphology Roundness
+Morphology Elongation
+Morphology Equivalent Diameter
+Morphology Major Axis Length
+Morphology Minor Axis Length
+Morphology Mean Radius
+Cytoplasm Morphology Area
+Cytoplasm Morphology Perimeter
+Cytoplasm Morphology Eccentricity
+Cytoplasm Morphology Extent
+Cytoplasm Morphology Convexity
+Cytoplasm Morphology Circularity
+Cytoplasm Morphology Roundness
+Cytoplasm Morphology Elongation
+Cytoplasm Morphology Equivalent Diameter
+Cytoplasm Morphology Major Axis Length
+Cytoplasm Morphology Minor Axis Length
+Cytoplasm Morphology Maximum Radius
+Membrane Morphology Area
+Membrane Morphology Perimeter
+Membrane Morphology Eccentricity
+Membrane Morphology Extent
+Membrane Morphology Convexity
+Membrane Morphology Circularity
+Membrane Morphology Roundness
+Membrane Morphology Elongation
+Membrane Morphology Equivalent Diameter
+Membrane Morphology Major Axis Length
+Membrane Morphology Minor Axis Length
+Membrane Morphology Maximum Radius
+Membrane Morphology Mean Radius
+Cytobody Morphology Area
+Cytobody Morphology Perimeter
+Cytobody Morphology Eccentricity
+Cytobody Morphology Extent
+Cytobody Morphology Convexity
+Cytobody Morphology Circularity
+Cytobody Morphology Roundness
+Cytobody Morphology Elongation
+Cytobody Morphology Equivalent Diameter
+Cytobody Morphology Major Axis Length
+Cytobody Morphology Minor Axis Length
+Cytobody Morphology Maximum Radius
+Cytobody Morphology Mean Radius
+Nucleus Intensity mean DAPI
+Intensity mean DAPI
+Cytoplasm Intensity mean DAPI
+Nucleus Intensity mean Paxillin
+Cytoplasm Intensity mean Paxillin
+Membrane Intensity mean Paxillin
+Nucleus Intensity mean GM130
+Intensity mean GM130
+Cytoplasm Intensity mean GM130
+Membrane Intensity mean GM130
+Nucleus Intensity mean Actin
+Intensity mean Actin
+Cytoplasm Intensity mean Actin
+Nucleus Intensity mean EEA1
+Intensity mean EEA1
+Cytoplasm Intensity mean EEA1
+Nucleus Intensity mean ERGIC53
+Intensity mean ERGIC53
+Cytoplasm Intensity mean ERGIC53
+Membrane Intensity mean ERGIC53
+Intensity mean ABCA1
+Cytoplasm Intensity mean ABCA1
+Membrane Intensity mean ABCA1
+Nucleus Intensity mean Calreticulin
+Intensity mean Calreticulin
+Cytoplasm Intensity mean Calreticulin
+Membrane Intensity mean Calreticulin
+Intensity mean Sec13
+Cytoplasm Intensity mean Sec13
+Membrane Intensity mean Sec13
+Nucleus Intensity mean ABCD3
+Intensity mean ABCD3
+Cytoplasm Intensity mean ABCD3
+Membrane Intensity mean ABCD3
+Nucleus Intensity mean Dynamin
+Intensity mean Dynamin
+Cytoplasm Intensity mean Dynamin
+Membrane Intensity mean Dynamin
+Nucleus Intensity mean YAP
+Membrane Intensity mean YAP
+Nucleus Intensity mean HSP60
+Intensity mean HSP60
+Cytoplasm Intensity mean HSP60
+Membrane Intensity mean HSP60
+Nucleus Intensity mean CyclinB
+Intensity mean CyclinB
+Cytoplasm Intensity mean CyclinB
+Nucleus Intensity mean PCNA
+Intensity mean PCNA
+Membrane Intensity mean PCNA
+Nucleus Intensity mean PolII
+Nucleus Intensity mean VPS35
+Intensity mean VPS35
+Cytoplasm Intensity mean VPS35
+Membrane Intensity mean VPS35
+Nucleus Intensity mean pRB
+Intensity mean pRB
+Cytoplasm Intensity mean pRB
+Membrane Intensity mean pRB
+Nucleus Intensity mean Tubulin
+Intensity mean Tubulin
+Cytoplasm Intensity mean Tubulin
+Membrane Intensity mean Tubulin
+Nucleus Intensity mean DDX6
+Intensity mean DDX6
+Cytoplasm Intensity mean DDX6
+Membrane Intensity mean DDX6
+Nucleus Intensity mean SUCCS
+Intensity mean SUCCS
+Cytoplasm Intensity mean SUCCS
+Membrane Intensity mean SUCCS
+Cytobody Intensity mean Paxillin
+Cytobody Intensity mean GM130
+Cytobody Intensity mean Actin
+Cytobody Intensity mean EEA1
+Cytobody Intensity mean ERGIC53
+Cytobody Intensity mean ABCA1
+Cytobody Intensity mean Calreticulin
+Cytobody Intensity mean Sec13
+Cytobody Intensity mean ABCD3
+Cytobody Intensity mean Dynamin
+Cytobody Intensity mean HSP60
+Cytobody Intensity mean CyclinB
+Cytobody Intensity mean VPS35
+Cytobody Intensity mean pRB
+Cytobody Intensity mean Tubulin
+Cytobody Intensity mean DDX6
+Cytobody Intensity mean SUCCS
+Nucleus Intensity std DAPI
+Intensity std DAPI
+Cytoplasm Intensity std DAPI
+Nucleus Intensity std Paxillin
+Nucleus Intensity std GM130
+Membrane Intensity std GM130
+Nucleus Intensity std Actin
+Intensity std Actin
+Cytoplasm Intensity std Actin
+Intensity std EEA1
+Cytoplasm Intensity std EEA1
+Membrane Intensity std EEA1
+Nucleus Intensity std ERGIC53
+Intensity std ERGIC53
+Cytoplasm Intensity std ERGIC53
+Membrane Intensity std ERGIC53
+Nucleus Intensity std ABCA1
+Intensity std ABCA1
+Cytoplasm Intensity std ABCA1
+Membrane Intensity std ABCA1
+Nucleus Intensity std Calreticulin
+Intensity std Calreticulin
+Cytoplasm Intensity std Calreticulin
+Membrane Intensity std Calreticulin
+Nucleus Intensity std Sec13
+Cytoplasm Intensity std Sec13
+Nucleus Intensity std ABCD3
+Intensity std ABCD3
+Cytoplasm Intensity std ABCD3
+Membrane Intensity std ABCD3
+Nucleus Intensity std Dynamin
+Intensity std Dynamin
+Cytoplasm Intensity std Dynamin
+Intensity std YAP
+Nucleus Intensity std HSP60
+Intensity std HSP60
+Cytoplasm Intensity std HSP60
+Membrane Intensity std HSP60
+Nucleus Intensity std CyclinB
+Intensity std CyclinB
+Cytoplasm Intensity std CyclinB
+Nucleus Intensity std PCNA
+Intensity std PCNA
+Membrane Intensity std PCNA
+Nucleus Intensity std PolII
+Intensity std PolII
+Nucleus Intensity std VPS35
+Intensity std VPS35
+Cytoplasm Intensity std VPS35
+Membrane Intensity std VPS35
+Nucleus Intensity std pRB
+Intensity std pRB
+Cytoplasm Intensity std pRB
+Membrane Intensity std pRB
+Nucleus Intensity std Tubulin
+Intensity std Tubulin
+Cytoplasm Intensity std Tubulin
+Intensity std DDX6
+Cytoplasm Intensity std DDX6
+Membrane Intensity std DDX6
+Nucleus Intensity std SUCCS
+Intensity std SUCCS
+Cytoplasm Intensity std SUCCS
+Membrane Intensity std SUCCS
+Cytobody Intensity std Paxillin
+Cytobody Intensity std Actin
+Cytobody Intensity std ERGIC53
+Cytobody Intensity std ABCA1
+Cytobody Intensity std Calreticulin
+Cytobody Intensity std ABCD3
+Cytobody Intensity std Dynamin
+Cytobody Intensity std HSP60
+Cytobody Intensity std CyclinB
+Cytobody Intensity std PCNA
+Cytobody Intensity std PolII
+Cytobody Intensity std VPS35
+Cytobody Intensity std pRB
+Cytobody Intensity std Tubulin
+Cytobody Intensity std SUCCS
+Nucleus Intensity sum DAPI
+Intensity sum DAPI
+Cytoplasm Intensity sum DAPI
+Nucleus Intensity sum Paxillin
+Nucleus Intensity sum GM130
+Intensity sum GM130
+Cytoplasm Intensity sum GM130
+Membrane Intensity sum GM130
+Nucleus Intensity sum Actin
+Intensity sum Actin
+Cytoplasm Intensity sum Actin
+Nucleus Intensity sum EEA1
+Intensity sum EEA1
+Cytoplasm Intensity sum EEA1
+Nucleus Intensity sum ERGIC53
+Intensity sum ERGIC53
+Cytoplasm Intensity sum ERGIC53
+Membrane Intensity sum ERGIC53
+Intensity sum ABCA1
+Cytoplasm Intensity sum ABCA1
+Membrane Intensity sum ABCA1
+Nucleus Intensity sum Calreticulin
+Intensity sum Calreticulin
+Cytoplasm Intensity sum Calreticulin
+Membrane Intensity sum Calreticulin
+Intensity sum Sec13
+Cytoplasm Intensity sum Sec13
+Membrane Intensity sum Sec13
+Nucleus Intensity sum ABCD3
+Intensity sum ABCD3
+Cytoplasm Intensity sum ABCD3
+Membrane Intensity sum ABCD3
+Nucleus Intensity sum Dynamin
+Intensity sum Dynamin
+Cytoplasm Intensity sum Dynamin
+Membrane Intensity sum Dynamin
+Nucleus Intensity sum YAP
+Membrane Intensity sum YAP
+Nucleus Intensity sum HSP60
+Intensity sum HSP60
+Cytoplasm Intensity sum HSP60
+Membrane Intensity sum HSP60
+Nucleus Intensity sum CyclinB
+Intensity sum CyclinB
+Cytoplasm Intensity sum CyclinB
+Nucleus Intensity sum PCNA
+Intensity sum PCNA
+Membrane Intensity sum PCNA
+Nucleus Intensity sum PolII
+Nucleus Intensity sum VPS35
+Intensity sum VPS35
+Cytoplasm Intensity sum VPS35
+Membrane Intensity sum VPS35
+Nucleus Intensity sum pRB
+Intensity sum pRB
+Cytoplasm Intensity sum pRB
+Nucleus Intensity sum Tubulin
+Intensity sum Tubulin
+Cytoplasm Intensity sum Tubulin
+Membrane Intensity sum Tubulin
+Nucleus Intensity sum DDX6
+Intensity sum DDX6
+Cytoplasm Intensity sum DDX6
+Membrane Intensity sum DDX6
+Nucleus Intensity sum SUCCS
+Intensity sum SUCCS
+Cytoplasm Intensity sum SUCCS
+Membrane Intensity sum SUCCS
+Cytobody Intensity sum GM130
+Cytobody Intensity sum Actin
+Cytobody Intensity sum EEA1
+Cytobody Intensity sum ERGIC53
+Cytobody Intensity sum ABCA1
+Cytobody Intensity sum Calreticulin
+Cytobody Intensity sum Sec13
+Cytobody Intensity sum ABCD3
+Cytobody Intensity sum Dynamin
+Cytobody Intensity sum HSP60
+Cytobody Intensity sum CyclinB
+Cytobody Intensity sum VPS35
+Cytobody Intensity sum pRB
+Cytobody Intensity sum Tubulin
+Cytobody Intensity sum DDX6
+Cytobody Intensity sum SUCCS
+Nucleus Texture Haralick info measure corr
+Cytoplasm Texture Haralick info measure corr
+Cytoplasm Texture Haralick info measure corr
+Cytoplasm Texture Haralick info measure corr
+Cytoplasm Texture Haralick info measure corr
+Cytoplasm Texture Haralick info measure corr
+Cytoplasm Texture Haralick info measure corr
+Cytoplasm Texture Haralick info measure corr
+Cytoplasm Texture Haralick info measure corr
+Cytoplasm Texture Haralick info measure corr
+Cytoplasm Texture Haralick info measure corr
+Cytoplasm Texture Haralick info measure corr
+Nucleus Texture Haralick info measure corr
+Nucleus Texture Haralick info measure corr
+Nucleus Texture Haralick info measure corr
+Nucleus Texture Haralick info measure corr
+Cytoplasm Texture Haralick info measure corr
+Cytoplasm Texture Haralick info measure corr
+Cytoplasm Texture Haralick info measure corr
+Cytoplasm Texture Haralick info measure corr
+Cytoplasm Texture Haralick info measure corr
+Cytoplasm Texture Haralick info measure corr
+Cytoplasm Texture Haralick info measure corr
+Nucleus Texture Haralick contrast DAPI
+Nucleus Texture Haralick contrast PCNA
+Nucleus Texture Haralick contrast SUCCS
+Cytoplasm Texture Haralick contrast GM130
+Cytoplasm Texture Haralick contrast Actin
+Cytoplasm Texture Haralick contrast ERGIC53
+Cytoplasm Texture Haralick contrast ABCD3
+Cytoplasm Texture Haralick contrast HSP60
+Nucleus Texture Haralick contrast DAPI
+Nucleus Texture Haralick contrast PolII
+Nucleus Texture Haralick contrast SUCCS
+Cytoplasm Texture Haralick contrast GM130
+Cytoplasm Texture Haralick contrast Actin
+Cytoplasm Texture Haralick contrast ERGIC53
+Cytoplasm Texture Haralick contrast ABCD3
+Cytoplasm Texture Haralick contrast HSP60
+Cytoplasm Texture Haralick contrast Tubulin
+Cytoplasm Texture Haralick contrast SUCCS
+Nucleus Texture Haralick contrast DAPI
+Nucleus Texture Haralick contrast PCNA
+Nucleus Texture Haralick contrast SUCCS
+Cytoplasm Texture Haralick contrast GM130
+Cytoplasm Texture Haralick contrast Actin
+Cytoplasm Texture Haralick contrast EEA1
+Cytoplasm Texture Haralick contrast ERGIC53
+Cytoplasm Texture Haralick contrast Calreticuli
+Cytoplasm Texture Haralick contrast ABCD3
+Cytoplasm Texture Haralick contrast HSP60
+Cytoplasm Texture Haralick contrast Tubulin
+Nucleus Texture Haralick correlation DAPI
+Nucleus Texture Haralick correlation PCNA
+Nucleus Texture Haralick correlation PolII
+Nucleus Texture Haralick correlation SUCCS
+Cytoplasm Texture Haralick correlation Paxillin
+Cytoplasm Texture Haralick correlation GM130
+Cytoplasm Texture Haralick correlation Actin
+Cytoplasm Texture Haralick correlation ERGIC53
+Cytoplasm Texture Haralick correlation ABCD3
+Cytoplasm Texture Haralick correlation HSP60
+Cytoplasm Texture Haralick correlation Tubulin
+Nucleus Texture Haralick correlation DAPI
+Nucleus Texture Haralick correlation PCNA
+Nucleus Texture Haralick correlation PolII
+Nucleus Texture Haralick correlation SUCCS
+Cytoplasm Texture Haralick correlation GM130
+Cytoplasm Texture Haralick correlation Actin
+Cytoplasm Texture Haralick correlation ERGIC53
+Cytoplasm Texture Haralick correlation Calretic
+Cytoplasm Texture Haralick correlation ABCD3
+Cytoplasm Texture Haralick correlation HSP60
+Cytoplasm Texture Haralick correlation Tubulin
+Cytoplasm Texture Haralick correlation SUCCS
+Nucleus Texture Haralick correlation DAPI
+Nucleus Texture Haralick correlation PCNA
+Nucleus Texture Haralick correlation SUCCS
+Cytoplasm Texture Haralick correlation GM130
+Cytoplasm Texture Haralick correlation Actin
+Cytoplasm Texture Haralick correlation EEA1
+Cytoplasm Texture Haralick correlation ERGIC53
+Cytoplasm Texture Haralick correlation Calretic
+Cytoplasm Texture Haralick correlation ABCD3
+Cytoplasm Texture Haralick correlation HSP60
+Cytoplasm Texture Haralick correlation Tubulin
+Nucleus Texture Haralick entropy DAPI
+Nucleus Texture Haralick entropy PCNA
+Nucleus Texture Haralick entropy PolII
+Nucleus Texture Haralick entropy SUCCS
+Cytoplasm Texture Haralick entropy Paxillin
+Cytoplasm Texture Haralick entropy GM130
+Cytoplasm Texture Haralick entropy Actin
+Cytoplasm Texture Haralick entropy EEA1
+Cytoplasm Texture Haralick entropy ERGIC53
+Cytoplasm Texture Haralick entropy Calreticulin
+Cytoplasm Texture Haralick entropy Sec13
+Cytoplasm Texture Haralick entropy ABCD3
+Cytoplasm Texture Haralick entropy HSP60
+Cytoplasm Texture Haralick entropy VPS35
+Cytoplasm Texture Haralick entropy Tubulin
+Nucleus Texture Haralick entropy DAPI
+Nucleus Texture Haralick entropy PCNA
+Nucleus Texture Haralick entropy PolII
+Nucleus Texture Haralick entropy SUCCS
+Cytoplasm Texture Haralick entropy Paxillin
+Cytoplasm Texture Haralick entropy GM130
+Cytoplasm Texture Haralick entropy Actin
+Cytoplasm Texture Haralick entropy ERGIC53
+Cytoplasm Texture Haralick entropy ABCD3
+Cytoplasm Texture Haralick entropy Tubulin
+Nucleus Texture Haralick angular second moment
+Nucleus Texture Haralick angular second moment
+Nucleus Texture Haralick angular second moment
+Cytoplasm Texture Haralick angular second moment
+Cytoplasm Texture Haralick angular second moment
+Cytoplasm Texture Haralick angular second moment
+Cytoplasm Texture Haralick angular second moment
+Cytoplasm Texture Haralick angular second moment
+Cytoplasm Texture Haralick angular second moment
+Cytoplasm Texture Haralick angular second moment
+Cytoplasm Texture Haralick angular second moment
+Nucleus Texture Haralick angular second moment
+Cytoplasm Texture Haralick angular second moment
+Cytoplasm Texture Haralick angular second moment
+Cytoplasm Texture Haralick angular second moment
+Cytoplasm Texture Haralick angular second moment
+Cytoplasm Texture Haralick angular second moment
+Cytoplasm Texture Haralick angular second moment
+Cytoplasm Texture Haralick angular second moment
+Nucleus Texture Gabor frequency DAPI
+Nucleus Texture Gabor frequency PCNA
+Nucleus Texture Gabor frequency PolII
+Nucleus Texture Gabor frequency SUCCS
+Cytoplasm Texture Gabor frequency Paxillin
+Cytoplasm Texture Gabor frequency Actin
+Cytoplasm Texture Gabor frequency ERGIC53
+Cytoplasm Texture Gabor frequency Calreticulin
+Cytoplasm Texture Gabor frequency ABCD3
+Cytoplasm Texture Gabor frequency HSP60
+Cytoplasm Texture Gabor frequency VPS35
+Cytoplasm Texture Gabor frequency Tubulin
+Cytoplasm Texture Gabor frequency SUCCS
+Nucleus Texture Gabor frequency DAPI
+Nucleus Texture Gabor frequency PCNA
+Nucleus Texture Gabor frequency PolII
+Nucleus Texture Gabor frequency SUCCS
+Cytoplasm Texture Gabor frequency Paxillin
+Cytoplasm Texture Gabor frequency Actin
+Cytoplasm Texture Gabor frequency ERGIC53
+Cytoplasm Texture Gabor frequency Calreticulin
+Cytoplasm Texture Gabor frequency Sec13
+Cytoplasm Texture Gabor frequency ABCD3
+Cytoplasm Texture Gabor frequency HSP60
+Cytoplasm Texture Gabor frequency VPS35
+Cytoplasm Texture Gabor frequency Tubulin
+Cytoplasm Texture Gabor frequency SUCCS
+Nucleus Texture Gabor frequency DAPI
+Nucleus Texture Gabor frequency PCNA
+Nucleus Texture Gabor frequency PolII
+Nucleus Texture Gabor frequency SUCCS
+Cytoplasm Texture Gabor frequency Paxillin
+Cytoplasm Texture Gabor frequency Actin
+Cytoplasm Texture Gabor frequency ERGIC53
+Cytoplasm Texture Gabor frequency Calreticulin
+Cytoplasm Texture Gabor frequency Sec13
+Cytoplasm Texture Gabor frequency ABCD3
+Cytoplasm Texture Gabor frequency HSP60
+Cytoplasm Texture Gabor frequency VPS35
+Cytoplasm Texture Gabor frequency Tubulin
+Cytoplasm Texture Gabor frequency SUCCS
+Nucleus Texture Hu DAPI
+Nucleus Texture Hu PCNA
+Nucleus Texture Hu PolII
+Nucleus Texture Hu SUCCS
+Cytoplasm Texture Hu Paxillin
+Cytoplasm Texture Hu GM130
+Cytoplasm Texture Hu Actin
+Cytoplasm Texture Hu EEA1
+Cytoplasm Texture Hu ERGIC53
+Cytoplasm Texture Hu Calreticulin
+Cytoplasm Texture Hu Sec13
+Cytoplasm Texture Hu ABCD3
+Cytoplasm Texture Hu HSP60
+Cytoplasm Texture Hu VPS35
+Cytoplasm Texture Hu Tubulin
+Cytoplasm Texture Hu DDX6
+Cytoplasm Texture Hu SUCCS
+NeighborNumber
+PercentTouching
+LocalCellDensity
+ParaLocalCellDensity
+BodyCellDensity
+ParaBodyCellDensity
+SingleCellIndicator
+EdgeIndicator

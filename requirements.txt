@@ -1,0 +1,23 @@
+# PITCH pipeline (MLP + Integrated Gradients + Decision Tree)
+# Tested with Python 3.11-3.14.
+
+# Core numerics & I/O
+numpy
+pandas
+scipy
+pyarrow            # parquet I/O for the distilled CosMx/CITE tables
+
+# Deep learning & interpretability
+torch>=2.1         # MPS (Apple GPU) / CUDA auto-detected at runtime
+captum             # Integrated Gradients
+
+# Machine learning
+scikit-learn
+
+# Visualization
+matplotlib
+
+# --- Optional ---
+lightgbm           # one of the benchmark models (skipped gracefully if absent)
+h5py               # only to re-distill EGF from the raw Data_1.mat
+openpyxl           # only to re-distill CosMx/CITE from the raw .xlsx

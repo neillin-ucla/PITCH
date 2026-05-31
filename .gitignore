@@ -1,0 +1,33 @@
+# macOS
+.DS_Store
+__MACOSX/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Large raw data (regenerate via data/fetch_data.py + preprocessing)
+*.mat
+*.h5ad
+data/**/*.raw.*
+
+# Regenerable benchmark caches/outputs (rebuild via benchmarking/prepare_data.py)
+benchmarking/cache/
+benchmarking/output/
+*.tmp
+
+# Orchestration scratch (not part of the published pipeline)
+.workflows/
+
+# Regenerable trained-model / IG caches (rebuild via pipelines/egf/run_egf.py)
+results/egf/egf_model.pth
+results/egf/egf_ig_*.npz
+
+# Secrets — never commit keys
+.env
+*.key
+secrets.*

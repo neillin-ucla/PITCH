@@ -1,0 +1,153 @@
+{
+  "dataset": "cite",
+  "device": "Apple MPS (GPU)",
+  "seed": 11,
+  "n_cells": 8617,
+  "n_features": 1500,
+  "target": "CD45RA",
+  "mlp": {
+    "pearson_r": 0.7912106513977051,
+    "r2": 0.616332471370697,
+    "rmse": 0.6175128817558289
+  },
+  "linear": {
+    "pearson_r": 0.7761435508728027,
+    "r2": 0.5872246026992798,
+    "rmse": 0.6405092477798462
+  },
+  "ig_top_features": [
+    {
+      "feature": "HUMAN_GNLY",
+      "mean_abs_attr": 0.048011261969804764
+    },
+    {
+      "feature": "HUMAN_NKG7",
+      "mean_abs_attr": 0.04205009341239929
+    },
+    {
+      "feature": "HUMAN_GZMA",
+      "mean_abs_attr": 0.02851620316505432
+    },
+    {
+      "feature": "HUMAN_CST3",
+      "mean_abs_attr": 0.025894571095705032
+    },
+    {
+      "feature": "HUMAN_LYZ",
+      "mean_abs_attr": 0.023793939501047134
+    },
+    {
+      "feature": "HUMAN_S100A12",
+      "mean_abs_attr": 0.020962156355381012
+    },
+    {
+      "feature": "HUMAN_FCN1",
+      "mean_abs_attr": 0.02021694928407669
+    },
+    {
+      "feature": "HUMAN_GZMB",
+      "mean_abs_attr": 0.019351916387677193
+    },
+    {
+      "feature": "HUMAN_CD8B",
+      "mean_abs_attr": 0.01641136035323143
+    },
+    {
+      "feature": "HUMAN_RP11-1143G9.4",
+      "mean_abs_attr": 0.016299815848469734
+    },
+    {
+      "feature": "HUMAN_KLRD1",
+      "mean_abs_attr": 0.014816445298492908
+    },
+    {
+      "feature": "HUMAN_S100A8",
+      "mean_abs_attr": 0.01481244619935751
+    },
+    {
+      "feature": "HUMAN_KLRB1",
+      "mean_abs_attr": 0.01401517167687416
+    },
+    {
+      "feature": "HUMAN_LGALS2",
+      "mean_abs_attr": 0.01377309113740921
+    },
+    {
+      "feature": "MOUSE_Cald1",
+      "mean_abs_attr": 0.012881586328148842
+    },
+    {
+      "feature": "HUMAN_CST7",
+      "mean_abs_attr": 0.012195122428238392
+    },
+    {
+      "feature": "HUMAN_S100B",
+      "mean_abs_attr": 0.01211228221654892
+    },
+    {
+      "feature": "HUMAN_CD14",
+      "mean_abs_attr": 0.01185428723692894
+    },
+    {
+      "feature": "HUMAN_HLA-DRB1",
+      "mean_abs_attr": 0.01150512509047985
+    },
+    {
+      "feature": "HUMAN_CCL5",
+      "mean_abs_attr": 0.01106658112257719
+    }
+  ],
+  "dt_focus_feature": "HUMAN_GNLY",
+  "dt_positive_leaves": 4,
+  "dt_best_leaf_precision": 0.9554531490015361,
+  "dt_heldout_precision": 0.6431924882629108,
+  "dt_positive_rules": [
+    {
+      "conditions": [
+        "HUMAN_NKG7 <= 1.220",
+        "HUMAN_CTSW > 2.358"
+      ],
+      "precision": 0.75,
+      "n": 7,
+      "n_positive": 0
+    },
+    {
+      "conditions": [
+        "HUMAN_NKG7 > 1.220",
+        "HUMAN_GZMB <= 1.379",
+        "HUMAN_HOPX <= 1.314",
+        "HUMAN_NKG7 > 1.705"
+      ],
+      "precision": 0.76,
+      "n": 43,
+      "n_positive": 0
+    },
+    {
+      "conditions": [
+        "HUMAN_NKG7 > 1.220",
+        "HUMAN_GZMB <= 1.379",
+        "HUMAN_HOPX > 1.314",
+        "MOUSE_Rps14 <= 0.635"
+      ],
+      "precision": 0.912751677852349,
+      "n": 94,
+      "n_positive": 0
+    },
+    {
+      "conditions": [
+        "HUMAN_NKG7 > 1.220",
+        "HUMAN_GZMB > 1.379",
+        "HUMAN_ARMC2 <= 3.826",
+        "HUMAN_ETV2 <= 4.475"
+      ],
+      "precision": 0.9554531490015361,
+      "n": 738,
+      "n_positive": 0
+    }
+  ],
+  "expected": {
+    "mlp_pearson_r": "~0.80",
+    "ig_top_features": "GNLY, GZMB, KLRD1",
+    "dt_states": "mature (KLRD1+/NKG7+/GZMB+/CST3-), primed (NKG7+/GZMB-/S100A12-)"
+  }
+}
